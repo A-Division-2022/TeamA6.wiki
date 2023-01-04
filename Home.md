@@ -1,5 +1,5 @@
 # welcome to team A6
-## Team A6 Prof. Sushant J
+## Team A6 Prof. Kiran Hubali
 ### Team details:
 |Sl.No|Roll.No|Photograph|Name|Address|Branch|Contact No.|
 |-----|-------|---------|----|-------|------|-------|
