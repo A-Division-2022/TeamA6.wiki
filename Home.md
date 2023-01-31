@@ -1,5 +1,5 @@
-# welcome to team A6
-## Team A6 Mr Kiran Hubli
+# Team A6
+## Team A6 Mr. Kiran Hubli
 ### Team details:
 |Sl.No|Roll.No|Photograph|Name|Address|Branch|
 |-----|-------|---------|----|-------|------|
