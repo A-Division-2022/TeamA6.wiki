@@ -5,7 +5,7 @@
 | Acrylic Sheet  | Length=0.05, Width=0.12, thickness=0.005, Volume=0.00022, Weight=0.2652 | 3 | Weight=0.5304 |117 | 62.0568 |
 | Acrylic Sheet  | Length=0.10, Width=0.12, thickness=0.005, Volume=0.00022, Weight=0.2652 | 1 | Weight=0.1768 |117 | 62.0568 |
 | Foam Sheet | Length=0.22, Width=0.10, thickness=0.012, Volume=0.0006, Weight=0.252 | 1 | Weight=0.252 | 85 | 21.42 |
-| L-Clamp | Weight=0.2, | 1 | Weight=0.2 | 153 | 122.4 |
+| L-Clamp | Weight=0.02, | 1 | Weight=0.2 | 153 | 122.4 |
 | Nut and Bolt | Weight=0.05 | 3 | Weight=0.15|153 | 918 |
  | | | | | Total | 1168.8048 |
 
